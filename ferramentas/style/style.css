@@ -56,6 +56,10 @@ h1, h2, h3, .logo {
   align-items: center;
   border-bottom: 1px solid var(--borda);
 }
+.btn-header{
+  display:none;
+
+}
 
 .logo {
   color: var(--texto);
@@ -463,21 +467,40 @@ footer strong {
 /* TABLETS E TELEMÓVEIS */
 @media (max-width: 800px) {
   .header {
-    flex-direction: column;
-    gap: 13px;
+    flex-direction: row;
+    gap: 10px;
+    justify-content:space-between;
+    flex-wrap:wrap;
   }
+  .header ul{
+   display:none;
+}
+.logo{
+  order:2;
 
-  .header ul {
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 10px 20px;
+}
+.contacto-btn-header{display:none;}
+
+  .header ul.ative {
+    justify-content: space-around;
+     gap: 10px 20px;
+    width:100%;
+    margin:0 auto;
+   order:3;
   }
+  .btn-header{
+   display:inline-block;
+   order:1;
+   background:var(--azul);
+
+}
 
   .inicio {
     flex-direction: column-reverse;
     text-align: center;
     padding: 55px 7%;
   }
+  
 
   .inicio-imagem {
     width: 220px;
