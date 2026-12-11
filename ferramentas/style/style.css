@@ -476,7 +476,7 @@ footer strong {
    display:none;
 }
 .logo{
-  order:2;
+  
 
 }
 .contacto-btn-header{display:none;}
@@ -486,11 +486,10 @@ footer strong {
      gap: 10px 20px;
     width:100%;
     margin:0 auto;
-   order:3;
+  
   }
   .btn-header{
    display:inline-block;
-   order:1;
    background:var(--azul);
 
 }
