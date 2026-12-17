@@ -38,20 +38,26 @@ content="https://raul-dombaxi.vercel.app">
 <body>
 
   
-  <header class="header">
-    <a class="logo" href="#inicio">Raúl <span>Dombaxi.</span></a>
-    <nav aria-label="Navegação principal">
-      <ul>
-        <li><a href="#inicio" class="mover">Início</a></li>
-        <li><a href="#sobre">Sobre</a></li>
-        <li><a href="#skills">Competências</a></li>
-        <li><a href="#projectos">Projetos</a></li>
-        
-      </ul>
-    </nav>
-    <a href="#contacto" arial-label="botão de contacto">Contacto</a>
-  </header>
+<header class="header">
 
+    <a class="logo" href="#inicio">Raúl <span>Dombaxi.</span></a>
+
+    <button class="btn-header" aria-label="Abrir menu" aria-expanded="false">
+        <i class="fa-solid fa-bars"></i>
+    </button>
+
+    <nav aria-label="Navegação principal">
+        <ul>
+            <li><a href="#inicio" class="mover">Início</a></li>
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#skills">Competências</a></li>
+            <li><a href="#projectos">Projetos</a></li>
+        </ul>
+    </nav>
+
+    <a href="#contacto" class="contacto-btn-header">Contacto</a>
+
+</header>
   <main>
     <section class="inicio" id="inicio">
       <div class="inicio-texto">
@@ -103,89 +109,31 @@ content="https://raul-dombaxi.vercel.app">
       </div>
     </section>
 
-    <section class="secao" id="projectos">
-      <div class="titulo-secao titulo-projectos">
+    
+<section class="secao" id="projectos">
+
+    <div class="titulo-secao titulo-projectos">
         <div>
-          <p class="etiqueta">FEITO COM CURIOSIDADE E PRÁTICA</p>
-          <h2>Projetos em destaque<span>.</span></h2>
-          <p class="subtexto">Uma seleção de experiências e ideias que fui transformando em código.</p>
+            <p class="etiqueta">FEITO COM CURIOSIDADE E PRÁTICA</p>
+            <h2>Projetos em destaque<span>.</span></h2>
+            <p class="subtexto">
+                Uma seleção de experiências e ideias que fui transformando em código.
+            </p>
         </div>
-        <p class="dica-scroll"><i class="fa-solid fa-arrow-left"></i> Desliza para explorar <i class="fa-solid fa-arrow-right"></i></p>
-      </div>
-      <div class="projetos-lista">
-       
-        <article class="projeto">
-          <div class="projeto-topo"><i class="fa-solid fa-calculator"></i><span>01</span></div>
-          <h3>Calculadora Web</h3>
-          <p>Uma calculadora simples para praticar lógica de programação, eventos e manipulação do DOM.</p>
-          <p class="tecnologias-projeto">HTML · CSS · JavaScript</p>
-          <a href="projectos/calculadora.html">Explorar projeto <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-        </article>
 
-        <article class="projeto">
-          <div class="projeto-topo"><i class="fa-solid fa-clock"></i><span>02</span></div>
-          <h3>Controlador do tempo</h3>
-          <p>Aplicação de prática criada para exercitar logica em algoritmos e uso do DOM simulando um relógio controlável.</p>
-          <p class="tecnologias-projeto">HTML · CSS · JavaScript</p>
-          <a href="projectos/relogio.html">Explorar projeto <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-        </article>
-        
-       
-        <article class="projeto">
-          <div class="projeto-topo"><i class="fa-solid fa-calendar-days"></i><span>03</span></div>
-          <h3>Conversor de idade</h3>
-          <p>Aplicação de prática com campos de formulário e apresentação de resultados através de JavaScript.</p>
-          <p class="tecnologias-projeto">HTML · CSS · JavaScript</p>
-          <a href="#">Explorar projeto <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-        </article>
-        
-        <article class="projeto">
-          <div class="projeto-topo"><i class="fa-solid fa-wifi"></i><span>04</span></div>
-          <h3>Deepnet</h3>
-          <p>Landing page criada para marketing deserviços e produtos.</p>
-          <p class="tecnologias-projeto">HTML · CSS · JavaScript</p>
-          <a href="https://deepnet-fibra.netlify.app">Explorar projeto <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-        </article>
-       
-        <article class="projeto">
-          <div class="projeto-topo"><i class="fa-solid fa-school"></i><span>05</span></div>
-          <h3>IMPPQ</h3>
-          <p>Portal online, website em desenvolvimento.</p>
-          <p class="tecnologias-projeto">HTML · CSS · JavaScript</p>
-          <a href="https://projecto-quineus-visual.vercel.app">Explorar projeto <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-        </article>
-
-       <article class="projeto">
-    <div class="projeto-topo">
-        <i class="fa-solid fa-mug-hot"></i>
-        <span>06</span>
+        <p class="dica-scroll">
+            <i class="fa-solid fa-arrow-left"></i>
+            Desliza para explorar
+            <i class="fa-solid fa-arrow-right"></i>
+        </p>
     </div>
 
-    <h3>Cafetária Horizonte</h3>
-    <p>Website moderno desenvolvido para apresentar os produtos, serviços e a identidade da Cafetária Horizonte.</p>
-    <p class="tecnologias-projeto">HTML · CSS · JavaScript</p>
-    <a href="https://cafetaria-horizonte.netlify.app/">
-        Explorar projeto <i class="fa-solid fa-arrow-up-right-from-square"></i>
-    </a>
-</article>
+    <div class="projetos-lista">
 
-<article class="projeto">
-    <div class="projeto-topo">
-        <i class="fa-brands fa-apple"></i>
-        <span>07</span>
+        
+
     </div>
-
-    <h3>Apple Clone</h3>
-    <p>Projeto criado para praticar desenvolvimento front-end através da recriação da interface de um site moderno.</p>
-    <p class="tecnologias-projeto">HTML · CSS · JavaScript</p>
-    <a href="projectos/site-apple-clone/index.html">
-        Explorar projeto <i class="fa-solid fa-arrow-up-right-from-square"></i>
-    </a>
-</article>
-      
-      
-      </div>
-    </section>
+</section>
 
     <section class="secao servicos">
       <div class="titulo-secao">
